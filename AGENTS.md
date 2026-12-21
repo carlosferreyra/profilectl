@@ -1,10 +1,7 @@
 # Agent Guidelines
 
 - Read CONTRIBUTING.md for guidelines on tools, workflow, and project structure
-- ALWAYS work on a new `claude/<short-description>` branch — never commit directly to `main`
-- ALWAYS open a Pull Request to `main` when work is complete, even for small changes
-- ALWAYS use Conventional Commits: `feat:`, `fix:`, `chore:`, `refactor:`, `test:`, `docs:`,
-  `build:`
+- PRs target `main`. Use Conventional Commits for commits and PR titles.
 
 ## Environment bootstrap
 
