@@ -11,6 +11,9 @@ extend-ignore-re = [
 # Tool names that typos doesn't know.
 clippy = "clippy"
 rhai = "rhai"
+ratatui = "ratatui"
+# AGENTS.md uses `pn` as an example of a name to avoid.
+pn = "pn"
 
 [files]
 extend-exclude = [
