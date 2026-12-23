@@ -11,4 +11,4 @@ path = "src/main.rs"
 
 [dependencies]
 xflags = "0.3"
-toml   = { version = "0.8", default-features = false, features = ["parse"] }
+toml   = { version = "1.2", default-features = false, features = ["parse"] }
